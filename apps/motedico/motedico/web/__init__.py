@@ -1,1 +1,0 @@
-"""MoTeDico web package."""

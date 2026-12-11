@@ -1,0 +1,7 @@
+{
+  "name": "AgentMesh Studio",
+  "description": "Decentralized coordination mesh and multi-agent enterprise studio for autonomous AI agents, economic simulations, cognitive newsletter filtering, and podcast generation.",
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
