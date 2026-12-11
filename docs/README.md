@@ -14,6 +14,7 @@
 - **[CAPABILITIES.md](CAPABILITIES.md)** — Comprehensive agent capability matrix across applications.
 - **[SECURITY.md](SECURITY.md)** — Threat model and security best practices.
 - **[AGENTSTR_INTEGRATION.md](AGENTSTR_INTEGRATION.md)** — MCP and `agentstr-sdk` integration.
+- **[AGENT_INTEGRATION.md](AGENT_INTEGRATION.md)** — Heterogeneous Multi-Agent Orchestration (Google Minis, OpenAI Dots, Meta Muse, xAI Grokbot), Pregel BSP, A2A + MCP, and HITL specification.
 
 ## Core Packages
 

@@ -221,7 +221,38 @@ Goal: Make the mesh accessible to non-technical users and compatible with indust
 
 ---
 
-### v4.0 Release Timeline
+### Milestone 4: Heterogeneous Agent Orchestration (2026)
+
+Goal: Orchestrate heterogeneous proactive, persistent, and computer-use agent systems (Google Minis, OpenAI Dots, Meta Muse, xAI Grokbot) using Pregel BSP supersteps, A2A, and MCP.
+
+#### Epic: Heterogeneous Provider Adapters (`Minis`, `Dots`, `Muse`, `Grokbot`)
+- **Description**: Standardize registration and execution of cross-vendor autonomous agents behind unified A2A + MCP interfaces.
+- **Acceptance Criteria**:
+  - [x] `Workspace_Delegator` (`google_minis`): Isolated context delegation (Drive folder / Gmail thread / Wiki-Forge ingest).
+  - [x] `Persistent_Planner` (`openai_dots`): Always-on project tracking with scheduled cron triggers and Codex CLI hooks.
+  - [x] `Personal_Coordinator` (`meta_muse`): 24/7 proactive workflow mediation and webhook triggers.
+  - [x] `Computer_Use_Executor` (`xai_grokbot`): Headless browser / terminal execution enforced under strict `wasm_strict` sandboxing.
+  - [x] Declarative `config.yaml` schema for agent capabilities, scopes, schedules, and sandbox policies.
+
+#### Epic: Wiki-Forge MCP & C64 Studio Deterministic Tools
+- **Description**: Connect AgentMesh orchestrator to external knowledge bases (Wiki-Forge) and deterministic toolchains (`c64forge` via MCP) with shared schema validation.
+- **Acceptance Criteria**:
+  - [x] Native MCP tool registry (`mcp://internal/wiki-forge`, `mcp://internal/portal`, `mcp://internal/codex-cli`, `mcp://internal/workspace`).
+  - [ ] Shared `c64-manifest.schema.json` contract and `c64-studio-agents` workflow integration (`POST /v1/runs`, SSE `/v1/runs/{id}/events`, `/v1/runs/{id}/approval`).
+  - [ ] Live Wiki-Forge API ingestion connector with automatic citation and provenance tagging.
+
+#### Epic: Pregel BSP Checkpointing, Human-in-the-Loop & OpenTelemetry Control Plane
+- **Description**: Fault-tolerant superstep execution with state checkpoints, idempotent rollback, distributed tracing, and real-time React monitoring dashboard.
+- **Acceptance Criteria**:
+  - [x] Express + SSE Orchestrator backend (`POST /api/v1/runs`, `GET /api/v1/runs/:id/events`, `POST /api/v1/runs/:id/approval`, `POST /api/v1/runs/:id/rollback`).
+  - [x] Human-in-the-Loop (HITL) approval gates pausing critical actions (`gmail_send`, `wiki_forge_ingest`, `terminal_exec`) until explicit operator sign-off.
+  - [x] OpenTelemetry trace & superstep span propagation across heterogeneous agents.
+  - [x] Real-time React Control Plane for node health, message bus queue, MCP registry, and live SSE run inspection.
+  - [ ] PostgreSQL persistent checkpoint backend and Redis Pub/Sub worker cluster adapter.
+
+---
+
+### v4.0+ Release Timeline
 
 | Version | Milestone | Target Date | Key Deliverables |
 |---|---|---|---|
@@ -231,6 +262,7 @@ Goal: Make the mesh accessible to non-technical users and compatible with indust
 | v4.1.0 | Marketplace Core | Q2 2027 | Marketplace Agent, Reputation Oracle |
 | v4.2.0 | Payments | Q3 2027 | Lightning + Cashu integration, EscrowAgent |
 | v4.3.0 | Mobile | Q4 2027 | Mobile Node MVP |
+| v4.4.0 | Heterogeneous Orchestration | Q4 2026 / Q1 2027 | Minis, Dots, Muse, Grokbot adapters, HITL & OpenTelemetry Control Plane |
 
 ---
 
